@@ -1,0 +1,9 @@
+{
+  "name": "mycnft-contracts-verify",
+  "private": true,
+  "type": "module",
+  "description": "Check that a MyCNFT deployment is exactly the code in this repository",
+  "dependencies": {
+    "@lucid-evolution/lucid": "0.8.9"
+  }
+}

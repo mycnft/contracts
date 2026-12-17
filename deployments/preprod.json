@@ -1,0 +1,56 @@
+{
+  "network": "Preprod",
+  "contracts": "mycnft-contracts v0.3",
+  "config": {
+    "seed": {
+      "txHash": "17f281e8e8781e3322d647e76e8602faa59d511acd6a3b86db7a50a7d5e864d1",
+      "outputIndex": 0
+    },
+    "policyId": "0bc2a7cc672924addf5356b212351dbf33456dbd4d8baf632b50dfc8",
+    "address": "addr_test1wq9u9f7vvu5jftwl2dttyy34rklnx3tdh4xchtmr9dgdljqyx9xu2"
+  },
+  "scripts": {
+    "config": {
+      "hash": "0bc2a7cc672924addf5356b212351dbf33456dbd4d8baf632b50dfc8",
+      "address": "addr_test1wq9u9f7vvu5jftwl2dttyy34rklnx3tdh4xchtmr9dgdljqyx9xu2",
+      "size": 1410
+    },
+    "cards": {
+      "hash": "9e42332750aaed273073efec9f6c453f5c175f73c98d2270e0156f45",
+      "address": "addr_test1wz0yyve82z4w6fesw0h7e8mvg5l4c96lw0yc6gnsuq2k73gwy974y",
+      "size": 2606
+    },
+    "vault": {
+      "hash": "3ff642c585b0539ff0162d111bfe8346c7ddaf50e3a543aba793e069",
+      "address": "addr_test1wqllvsk9skc988lszck3zxl7sdrv0hd02r362sat57f7q6gx0ukvm",
+      "size": 1818
+    },
+    "listing": {
+      "hash": "e408fd2f234e05c7a1d3093f102e8dcd1fd6f408ce90e04751c8a36c",
+      "address": "addr_test1wrjq3lf0yd8qt3ap6vyn7ypw3hx3l4h5pr8fpcz828y2xmqg9m8mp",
+      "size": 4229
+    }
+  },
+  "referenceScripts": {
+    "config": {
+      "txHash": "97779dc9a17806b76461c7f4f27a50fd324a00a19a5a508c4e144beb00a52f3a",
+      "outputIndex": 0,
+      "lovelace": "7089950"
+    },
+    "cards": {
+      "txHash": "97779dc9a17806b76461c7f4f27a50fd324a00a19a5a508c4e144beb00a52f3a",
+      "outputIndex": 1,
+      "lovelace": "12244710"
+    },
+    "listing": {
+      "txHash": "97779dc9a17806b76461c7f4f27a50fd324a00a19a5a508c4e144beb00a52f3a",
+      "outputIndex": 2,
+      "lovelace": "19239840"
+    },
+    "vault": {
+      "txHash": "97779dc9a17806b76461c7f4f27a50fd324a00a19a5a508c4e144beb00a52f3a",
+      "outputIndex": 3,
+      "lovelace": "8848430"
+    }
+  }
+}
